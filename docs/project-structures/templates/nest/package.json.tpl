@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": { "build": "tsc" },
+  "dependencies": {
+    "@nestjs/common": "11.2.14",
+    "@nestjs/core": "11.2.14",
+    "@nestjs/platform-express": "11.2.14",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": { "@types/node": "22.19.3", "typescript": "5.9.3" }
+}

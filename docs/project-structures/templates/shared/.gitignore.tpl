@@ -1,0 +1,9 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/dist/
+**/target/
+**/.venv/
+**/__pycache__/
+*.pyc
